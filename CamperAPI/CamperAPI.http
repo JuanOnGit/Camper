@@ -1,0 +1,6 @@
+@CamperAPI_HostAddress = http://localhost:5027
+
+GET {{CamperAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,6 +1,6 @@
 ﻿namespace APIService
 {
-    partial class Service1
+    partial class CallerService
     {
         /// <summary> 
         /// Required designer variable.

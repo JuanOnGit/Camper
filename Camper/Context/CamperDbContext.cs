@@ -12,6 +12,7 @@ namespace Camper.Context
 
 		public DbSet<Camper.Models.Camper> Campers { get; set; }
 		public DbSet<Camper.Models.CamperLog> CamperLogs { get; set; }
+		public DbSet<Camper.Models.Gear> Gear { get; set; }
 
 		protected override void OnModelCreating(DbModelBuilder modelBuilder)
 		{
@@ -19,6 +20,8 @@ namespace Camper.Context
             .HasRequired(l => l.Camper)
             .WithMany(c => c.Logs)
             .HasForeignKey(l => l.CamperId);
+
+            modelBuilder.Entity<Gear>().ToTable("Gear");
 
 			base.OnModelCreating(modelBuilder);
         }

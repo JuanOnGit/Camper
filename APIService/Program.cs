@@ -17,7 +17,7 @@ namespace APIService
             ServiceBase[] ServicesToRun;
             ServicesToRun = new ServiceBase[]
             {
-                new Service1()
+                new CallerService()
             };
             ServiceBase.Run(ServicesToRun);
         }

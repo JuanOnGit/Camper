@@ -10,15 +10,16 @@ using System.Threading.Tasks;
 
 namespace APIService
 {
-    public partial class Service1 : ServiceBase
+    public partial class CallerService : ServiceBase
     {
-        public Service1()
+        public CallerService()
         {
             InitializeComponent();
         }
 
         protected override void OnStart(string[] args)
         {
+            //TODO Consider running the CampsiteService through this service, but it is not required for the Camper application to function.
         }
 
         protected override void OnStop()
