@@ -14,7 +14,7 @@
             <MenuItem Header="Camper Log" Height="28.055" Width="116.42" ToolTip="" Click="MenuItem_Click_1"/>
             <MenuItem x:Name="EquipmentBtn" Header="Equipment" Height="28.055" Width="116.42" ToolTip="Organize your equipment here." Click="MenuItem_Click"/>
             <MenuItem Header="Change Gear" Height="28.055" Width="116.42" ToolTip="Change your gear here."/>
-            <MenuItem Header="Check Gear" Height="28.055" Width="116.42" ToolTip="Check your gear here. You can do such things as gear checklist and or gear replacement."/>
+            <MenuItem Header="Check Gear" Height="28.055" Width="116.42" ToolTip="Check and save your gear here. You can do such things as gear checklist and or gear replacement." Click="CheckGear_Click"/>
             <MenuItem Header="Campsites" Height="28.055" Width="116.42" ToolTip="Find campsites." Click="MenuItem_Click_2"/>
             <MenuItem Header="GPS" Height="28.055" Width="116.42" ToolTip="Use GPS to better navigate your camping journey."/>
         </Menu>
